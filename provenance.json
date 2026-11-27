@@ -1,7 +1,7 @@
 {
  "schema": "fieldwork/example-provenance/1",
  "built": "2026-11-13",
- "experiment": "https://github.com/digital-twin-ph/fieldwork/blob/main/docs/experiments/209-three-population-rasters-and-the-census.md",
+ "experiment": "https://github.com/fieldwork-app/fieldwork/blob/main/docs/experiments/209-three-population-rasters-and-the-census.md",
  "files": {
   "data/botswana_census_2022_districts.csv": {
    "source": "Statistics Botswana, Population Distribution, Structure and Density in Botswana (PHC 2022), March 2024, Table 1",
