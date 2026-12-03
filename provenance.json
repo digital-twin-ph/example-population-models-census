@@ -75,5 +75,108 @@
    "sha256": "efe97dd43536b7de34a9b07bf0408a766f2020ac54765b1e1f9da3631b941299",
    "licence": "CC BY 4.0"
   }
- ]
+ ],
+ "windows": {
+  "made": "2026-12-03",
+  "how": "Each window read from its source file by Fieldwork's own reader (raster-workflow.ts rereadWindow, 0.213 in development), checked against the window digest the project records, then gzipped (level 9). Fieldwork fetches a window the first time a workflow needs it, checks this file's digest as the catalog pins it, expands it no further than the window's size, and checks the window's digest before keeping it.",
+  "decision": "The practitioner, 2026-12-03: include the windows in the example; fetched when a workflow first needs them.",
+  "files": [
+   {
+    "country": "RWA",
+    "rasterInput": "worldpop",
+    "path": "windows/f376bb49679617293fa6f1712775a140b803f1fc16d6e907db9ccd32c39893f2.tif.gz",
+    "windowBytes": 21018968,
+    "windowSha256": "f376bb49679617293fa6f1712775a140b803f1fc16d6e907db9ccd32c39893f2",
+    "bytes": 7321390,
+    "sha256": "942c37bf053bc9251b81c5af68990609b4aff20fae92c5086a516578a3f001c2",
+    "readFrom": "rwa_pop_2025_CN_100m_R2025A_v1.tif",
+    "window": [
+     0,
+     0,
+     2444,
+     2150
+    ]
+   },
+   {
+    "country": "RWA",
+    "rasterInput": "grid3",
+    "path": "windows/33fce35e541717b723ce41c38d9336c1bd46183f9a71a62f817b2efb74f5fb50.tif.gz",
+    "windowBytes": 21018968,
+    "windowSha256": "33fce35e541717b723ce41c38d9336c1bd46183f9a71a62f817b2efb74f5fb50",
+    "bytes": 3744139,
+    "sha256": "003a50c108be2ec3335d2630fe0c775f2205579a4dfec564cf9e64a886d32566",
+    "readFrom": "rwa_SSApopulation_ 2025_v1_0_gridded.tif",
+    "window": [
+     0,
+     0,
+     2444,
+     2150
+    ]
+   },
+   {
+    "country": "RWA",
+    "rasterInput": "ghs",
+    "path": "windows/d9b76d63d9eac3d772a3cf194e7a0d7881e5367708bd8658548894abb92823bf.tif.gz",
+    "windowBytes": 42128280,
+    "windowSha256": "d9b76d63d9eac3d772a3cf194e7a0d7881e5367708bd8658548894abb92823bf",
+    "bytes": 16351566,
+    "sha256": "26edffeb1395b3747ebea94a394c3eaf3c04942d5919fb3239e5040c4561da72",
+    "readFrom": "GHS_POP_E2025_GLOBE_R2023A_4326_3ss_V1_0.tif",
+    "window": [
+     250634,
+     108167,
+     253081,
+     110319
+    ]
+   },
+   {
+    "country": "BWA",
+    "rasterInput": "worldpop",
+    "path": "windows/f966071e76393141194092a69f1298b924124732dfd0627539d7c4f7e40d750e.tif.gz",
+    "windowBytes": 492801592,
+    "windowSha256": "f966071e76393141194092a69f1298b924124732dfd0627539d7c4f7e40d750e",
+    "bytes": 10475757,
+    "sha256": "ab81db5f236356389d264c2849860502146694359568813fba17a1ea8aed8869",
+    "readFrom": "bwa_pop_2025_CN_100m_R2025A_v1.tif",
+    "window": [
+     0,
+     0,
+     11248,
+     10953
+    ]
+   },
+   {
+    "country": "BWA",
+    "rasterInput": "grid3",
+    "path": "windows/f7e062c3a362fc5275ab8056f4aa5c8dbfc34c104cb06245b5b2bc93701a503c.tif.gz",
+    "windowBytes": 492801592,
+    "windowSha256": "f7e062c3a362fc5275ab8056f4aa5c8dbfc34c104cb06245b5b2bc93701a503c",
+    "bytes": 2942685,
+    "sha256": "78d0ca1ecd844fba6f904f4a60ca08e17147f2c2f19c6617232a6ba6d045af8d",
+    "readFrom": "bwa_SSApopulation_ 2025_v1_0_gridded.tif",
+    "window": [
+     0,
+     0,
+     11248,
+     10953
+    ]
+   },
+   {
+    "country": "BWA",
+    "rasterInput": "ghs",
+    "path": "windows/d3457046ef192a386a5bb774e36d5156deec7dc51d4dc99e00345947f8ff8f32.tif.gz",
+    "windowBytes": 986223664,
+    "windowSha256": "d3457046ef192a386a5bb774e36d5156deec7dc51d4dc99e00345947f8ff8f32",
+    "bytes": 46054465,
+    "sha256": "96d2f565ab82ba14af947d785dc8a20d9eef4e30c2960aca8c07e50a48200222",
+    "readFrom": "GHS_POP_E2025_GLOBE_R2023A_4326_3ss_V1_0.tif",
+    "window": [
+     239999,
+     128244,
+     251251,
+     139200
+    ]
+   }
+  ]
+ }
 }

@@ -52,21 +52,12 @@ as a table per source.
 says what it did in Methods, and each source what it is: the two censuses, and WorldPop's, GRID3's and GHS-POP's
 citations with their DOIs, which References lists. Needs Fieldwork 0.116.0 for the sources in References.
 
-## Before opening it: the population files
+## The population windows
 
-The project carries where each raster came from, not its cells: a country's window from each source is hundreds of
-megabytes. Download the four files below once, and keep them. Open the project, then in each **Raster input** choose the
-file named there; it is checked against the digest of the file the example was built from before its window is read.
-GHS-POP needs no download: its window is read from the JRC's copy, in parts, with **Read the window again**.
-
-| Raster input | File | From | Bytes | sha256 |
-| --- | --- | --- | --- | --- |
-| Rwanda, WorldPop 2025 | `rwa_pop_2025_CN_100m_R2025A_v1.tif` | data.worldpop.org | 9,862,909 | `93bb39bb…580b` |
-| Rwanda, GRID3 2025 | `rwa_SSApopulation_ 2025_v1_0_gridded.tif` | data.worldpop.org | 5,051,620 | `17fdb538…8693` |
-| Botswana, WorldPop 2025 | `bwa_pop_2025_CN_100m_R2025A_v1.tif` | data.worldpop.org | 16,232,187 | `6d17fc52…8934` |
-| Botswana, GRID3 2025 | `bwa_SSApopulation_ 2025_v1_0_gridded.tif` | data.worldpop.org | 11,647,427 | `65507d71…62a4` |
-
-The full addresses and digests are in `provenance.json`.
+The six windows the workflows read, one from each source for each country, are carried in `windows/`, gzipped and
+named by the digest of the window each holds. Fieldwork fetches a window the first time a workflow needs it, checks
+it against that digest, and keeps it on the device; after that the workflow runs offline. The whole rasters they were
+cut from, their addresses and digests, and how each window was made are in `provenance.json`.
 
 ## Checked
 

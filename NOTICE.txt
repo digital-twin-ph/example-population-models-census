@@ -32,4 +32,7 @@ GHS-POP:  Schiavina M., Freire S., Carioli A., MacManus K. (2023): GHS-POP R2023
           (1975-2030). European Commission, Joint Research Centre. doi:10.2905/2FF68A52-5B5B-4A22-8F40-C41DA8332CFE.
           CC BY 4.0.
 
-None of the rasters is carried here: each is read where it is published, or from a file downloaded from there.
+Carried here, CC BY 4.0, under each source's citation above: the six raster windows the workflows read (WorldPop,
+GRID3 and GHS-POP for each country), cut from the published files and gzipped, in windows/. Each file is named by
+the digest of the window it holds; provenance.json says which file and window each came from. The whole rasters are
+not carried.
