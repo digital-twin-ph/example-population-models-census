@@ -19,8 +19,108 @@
    "total": 13246394,
    "terms": "none found; NISR's site returned server errors"
   },
+  "data/rwanda_census_ghs_shares.csv": {
+   "source": "Derived from NISR RPHC5 2022 census counts and rasterio-verified WorldPop 2025 / GHS-POP 2025 district totals (validation-lab population-districts-001 fixture)",
+   "built": "2026-12-30",
+   "rows": 30,
+   "bytes": 1642,
+   "sha256": "527dd7e93db757a1374e5562c85e246253af130aaa38fd0f4cde4f658a96a3bd"
+  },
+  "data/botswana_census_ghs_shares.csv": {
+   "source": "Derived from Statistics Botswana PHC 2022 census counts and rasterio-verified WorldPop 2025 / GHS-POP 2025 district totals (validation-lab population-districts-001 fixture)",
+   "built": "2026-12-30",
+   "rows": 28,
+   "bytes": 1572,
+   "sha256": "214c8ee4b3ec2c57aff678a8d8bc34a1e6d3121d5e6f4ba582ae344b12af8164"
+  },
+  "data/rwanda_overture_habitation.csv": {
+   "source": "Overture Maps Foundation release 2026-12-16.0 (buildings/building: 5,758,247 buildings; transportation/segment: 258,721 road segments, 85,292.4 km), aggregated to geoBoundaries RWA ADM2 (9469f09)",
+   "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/",
+   "built": "2026-12-30",
+   "rows": 30,
+   "bytes": 1852,
+   "sha256": "b36bbecde69c8d127b811f3c9fa270d2b671f8262ae6b592b35cd2c70cb2d126",
+   "licence": "ODbL 1.0 / CDLA-Permissive-2.0 (Google Open Buildings CC BY 4.0, Microsoft ML Buildings ODbL 1.0, OpenStreetMap ODbL 1.0)"
+  },
+  "data/botswana_overture_habitation.csv": {
+   "source": "Overture Maps Foundation release 2026-12-16.0 (buildings/building: 2,484,743 buildings; transportation/segment: 327,679 road segments, 164,551.2 km), aggregated to geoBoundaries BWA ADM2 (9469f09)",
+   "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-12-16.0/",
+   "built": "2026-12-30",
+   "rows": 28,
+   "bytes": 1799,
+   "sha256": "ba38b503ff34358f16ae4b8024801b9aa743d4ba23c5dac3f213fccc3f99e011",
+   "licence": "ODbL 1.0 / CDLA-Permissive-2.0 (Google Open Buildings CC BY 4.0, Microsoft ML Buildings ODbL 1.0, OpenStreetMap ODbL 1.0)"
+  },
+  "geo/rwanda_districts_adm2.geojson": {
+   "source": "Topology-preserving 0.0005-degree simplification of geoBoundaries gbOpen RWA ADM2 (release 9469f09); verified 0/183 OpenInfraMap point-in-polygon mismatches",
+   "built": "2026-12-30",
+   "features": 30,
+   "bytes": 396657,
+   "sha256": "0c5946839a7b424e3084bd3023154d311f5b1924e594f0b461197a55fc5324a9",
+   "licence": "CC BY 4.0"
+  },
+  "geo/botswana_districts_adm2.geojson": {
+   "source": "Topology-preserving 0.0005-degree simplification of geoBoundaries gbHumanitarian BWA ADM2 (release 9469f09); verified 0/358 OpenInfraMap point-in-polygon mismatches",
+   "built": "2026-12-30",
+   "features": 28,
+   "bytes": 188199,
+   "sha256": "4e262e4d876f37f6bd767d5af84c6fb603db90f3c90dd215400914ab6ae28acc",
+   "licence": "CC BY 3.0 IGO"
+  },
+  "geo/rwanda_overture_major_roads.geojson": {
+   "source": "Overture Maps 2026-12-16.0 transportation/segment motorway and trunk corridors inside Rwanda, compacted with shapely.ops.linemerge",
+   "built": "2026-12-30",
+   "features": 1141,
+   "bytes": 222495,
+   "sha256": "1428bd9dd601fbff8fa2622aadf280fd8be9cb5414095778abe8fb5e4136a42f",
+   "licence": "ODbL 1.0"
+  },
+  "geo/botswana_overture_major_roads.geojson": {
+   "source": "Overture Maps 2026-12-16.0 transportation/segment motorway and trunk corridors inside Botswana, compacted with shapely.ops.linemerge",
+   "built": "2026-12-30",
+   "features": 1290,
+   "bytes": 243123,
+   "sha256": "141377f6e397ef3cff26bc872d1ee6d2cd1d5802a1529c333e294bda63a90170",
+   "licence": "ODbL 1.0"
+  },
+  "geo/rwanda_openinframap_facilities.geojson": {
+   "source": "OpenInfraMap-schema OpenStreetMap utility facilities (power=substation|plant, telecom masts/exchanges/data_center, water_tower, water_works, wastewater_plant) via Overpass API, clipped to Rwanda ADM2; 454 raw power=generator panel arrays excluded",
+   "url": "https://github.com/openinframap/openinframap",
+   "retrieved": "2026-12-30",
+   "features": 183,
+   "bytes": 45752,
+   "sha256": "76526486ef1554ebaa33792ab74fb89b8ff23ea6268903b5e6297885fa165dc1",
+   "licence": "ODbL 1.0"
+  },
+  "geo/botswana_openinframap_facilities.geojson": {
+   "source": "OpenInfraMap-schema OpenStreetMap utility facilities (power=substation|plant, telecom masts/exchanges/data_center, water_tower, water_works, wastewater_plant) via Overpass API, clipped to Botswana ADM2; 658 raw power=generator panel arrays excluded",
+   "url": "https://github.com/openinframap/openinframap",
+   "retrieved": "2026-12-30",
+   "features": 358,
+   "bytes": 91420,
+   "sha256": "1b8a8286395fd626545ce1bd0aa2941a622ef786dd0315578225171febf79dfed",
+   "licence": "ODbL 1.0"
+  },
+  "geo/rwanda_openinframap_power_lines.geojson": {
+   "source": "OpenInfraMap-schema OpenStreetMap high-voltage power=line corridors clipped to Rwanda ADM2 via Overpass API",
+   "url": "https://github.com/openinframap/openinframap",
+   "retrieved": "2026-12-30",
+   "features": 95,
+   "bytes": 33162,
+   "sha256": "a59d78a54d934731cdeb03fcc5c779eecd423fddda61148b971916039e83db69",
+   "licence": "ODbL 1.0"
+  },
+  "geo/botswana_openinframap_power_lines.geojson": {
+   "source": "OpenInfraMap-schema OpenStreetMap high-voltage power=line corridors clipped to Botswana ADM2 via Overpass API",
+   "url": "https://github.com/openinframap/openinframap",
+   "retrieved": "2026-12-30",
+   "features": 239,
+   "bytes": 67316,
+   "sha256": "9db2c89b355dcf781e7804a3c177c4b995bbaba7a70e25d4802540801a9da226",
+   "licence": "ODbL 1.0"
+  },
   "fieldwork-project.json.gz": {
-   "what": "Two workflows; boundaries carried inside; raster windows carried as source, window and digest only"
+   "what": "Four workflows (W1/W2 raster vs census; W3/W4 Overture buildings, trunk roads, and OpenInfraMap utility triangulation); targets publication and story-map (6 chapters, 3 Explore stops with diagrams); boundaries and W3/W4 habitation data carried inside; W1/W2 raster windows carried as source, window and digest only"
   }
  },
  "rasters": [

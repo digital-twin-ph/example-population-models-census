@@ -36,3 +36,16 @@ Carried here, CC BY 4.0, under each source's citation above: the six raster wind
 GRID3 and GHS-POP for each country), cut from the published files and gzipped, in windows/. Each file is named by
 the digest of the window it holds; provenance.json says which file and window each came from. The whole rasters are
 not carried.
+
+Overture Maps (buildings & roads): Overture Maps Foundation, Release 2026-12-16.0 (buildings/building and
+          transportation/segment). Building footprints combine Google Open Buildings (CC BY 4.0), Microsoft ML
+          Buildings (ODbL 1.0), and OpenStreetMap (ODbL 1.0) under Overture's source mix (ODbL 1.0 / CDLA-Permissive-2.0).
+          Road networks and compacted trunk corridors (geo/*_overture_major_roads.geojson) carry © OpenStreetMap
+          contributors and the other sources each segment names, through Overture Maps Foundation (ODbL 1.0).
+
+OpenInfraMap / OpenStreetMap (utility infrastructure): Facility points (geo/*_openinframap_facilities.geojson) and
+          high-voltage transmission corridors (geo/*_openinframap_power_lines.geojson) follow the OpenInfraMap tagging
+          schema (https://github.com/openinframap/openinframap) and were queried from OpenStreetMap via the Overpass
+          API on 2026-12-30. © OpenStreetMap contributors, Open Database License (ODbL 1.0). Individual
+          power=generator panel arrays (454 in Rwanda, 658 in Botswana) are excluded from facility counts so single
+          solar farms do not dominate district totals.
